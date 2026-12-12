@@ -1,5 +1,5 @@
 const $cart = document.querySelector("#cart") as HTMLDialogElement;
-const $openCart = document.querySelector("#openCart") as HTMLButtonElement;
+export const $openCart = document.querySelector("#openCart") as HTMLButtonElement;
 const $closeButtons = document.querySelectorAll<HTMLButtonElement>("[data-close-cart]");
 
 export const setupCartDrawer = () => {

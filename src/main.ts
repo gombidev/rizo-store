@@ -4,6 +4,7 @@ import { renderProductsQuantity } from "./product/productsQuantity";
 import { hideProductsLoader, showProductsError } from "./product/productsLoader";
 import { setupCartDrawer } from "./cart/cartDrawer";
 import "./style.css";
+import { renderCartList } from "./cart/cartList";
 
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -21,3 +22,4 @@ const init = async () => {
 
 init();
 setupCartDrawer();
+renderCartList();
